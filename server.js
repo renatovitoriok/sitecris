@@ -9,7 +9,7 @@ const path = require('path');
 
 const PORT = Number(process.env.PORT) || 3200;
 const HOST = process.env.HOST || '127.0.0.1'; // use HOST=0.0.0.0 para aceitar conexões da rede
-const RAIZ = __dirname;
+const RAIZ = path.join(__dirname, 'public'); // somente esta pasta e publicada
 
 const ARQUIVOS_PUBLICOS = new Set(['index.html', 'style.css', 'script.js', 'robots.txt', 'sitemap.xml']);
 const PASTAS_PUBLICAS = ['assets'];
