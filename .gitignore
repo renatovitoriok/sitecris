@@ -1,0 +1,8 @@
+# Materiais de trabalho (nao fazem parte do site publicado)
+originais/
+descr.txt
+trat.txt
+.env
+.env.*
+node_modules/
+*.log
