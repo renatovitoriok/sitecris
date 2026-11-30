@@ -126,6 +126,7 @@ footer p + p { margin-top: 6px; }
   .hero { padding: 40px 0 56px; }
   .sobre .container, .contato-grid, .hero-grid { grid-template-columns: 1fr; }
   .hero-foto { max-height: 420px; }
+  .hero-texto .btn { display: block; max-width: 340px; margin: 0 auto; text-align: center; }
 
   .menu-toggle { display: flex; }
   nav { display: none; position: absolute; top: 100%; left: -4%; right: -4%; background: #fff; border-bottom: 1px solid #eee; box-shadow: 0 10px 20px rgba(0,0,0,.08); padding: 8px 4% 16px; }
