@@ -70,8 +70,8 @@ nav a.ativo { color: var(--rose-dark); font-weight: 700; }
 .sobre .container { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
 .sobre img { width: 100%; border-radius: 16px; box-shadow: 0 10px 30px rgba(0,0,0,.15); }
 .sobre h2 { font-size: 2rem; margin-bottom: 8px; }
-.sobre p { margin-bottom: 14px; }
-.sobre .destaque { font-family: "Playfair Display", Georgia, serif; font-size: 1.2rem; color: var(--rose-dark); margin-bottom: 18px; }
+.sobre p { margin-bottom: 14px; text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.sobre .destaque { text-align: left; hyphens: none; font-family: "Playfair Display", Georgia, serif; font-size: 1.2rem; color: var(--rose-dark); margin-bottom: 18px; }
 
 /* ---------- Tratamentos ---------- */
 .tratamentos h2 { text-align: center; font-size: 2.2rem; margin-bottom: 8px; }
@@ -126,6 +126,9 @@ footer p + p { margin-top: 6px; }
   .hero { padding: 40px 0 56px; }
   .sobre .container, .contato-grid, .hero-grid { grid-template-columns: 1fr; }
   .hero-foto { max-height: 420px; }
+  .sobre img { order: 2; }
+  .hero-texto p { font-size: clamp(.9rem, 4.2vw, 1.1rem); }
+  .hero-texto p .linha { display: block; }
   .hero-texto .btn { display: block; max-width: 340px; margin: 0 auto; text-align: center; }
 
   .menu-toggle { display: flex; }
